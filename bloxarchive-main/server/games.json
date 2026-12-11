@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Survive a Psycho",
+    "genre": "Survival",
+    "visits": 5700000
+  },
+  {
+    "id": 2,
+    "name": "Natural Disaster Survival",
+    "genre": "Survival",
+    "visits": 1800000
+  },
+  {
+    "id": 3,
+    "name": "Brookhaven",
+    "genre": "Roleplay",
+    "visits": 9200000
+  },
+  {
+    "id": 4,
+    "name": "Adopt Me",
+    "genre": "Roleplay",
+    "visits": 7500000
+  },
+  {
+    "id": 5,
+    "name": "Tower of Hell",
+    "genre": "Obby",
+    "visits": 3400000
+  }
+]
